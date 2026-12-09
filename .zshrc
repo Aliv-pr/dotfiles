@@ -53,3 +53,4 @@ export NVM_DIR="$HOME/.config/nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 export PATH=$PATH:$HOME/go/bin
 export GOPATH=$HOME/go
+export PATH="/snap/bin:$PATH"
